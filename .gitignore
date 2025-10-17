@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+.venv/
+venv/
+.idea/
+.vscode/
+*.egg-info/
+
+# dotenv
+.env
+
+# pyenv / pipenv / poetry
+.Python
+pip-wheel-metadata/
+
+# system
+.DS_Store
+Thumbs.db
